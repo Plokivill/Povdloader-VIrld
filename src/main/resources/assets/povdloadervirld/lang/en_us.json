@@ -1,0 +1,30 @@
+{
+    "key.povdloadervirld.record": "Start/Stop Recording",
+    "key.povdloadervirld.export": "Export World",
+    "key.povdloadervirld.clear": "Clear Cache",
+    "key.category.povdloadervirld.category": "Povdloader VIrld",
+
+    "povdloadervirld.gui.downloaded_worlds": "Downloaded Worlds",
+    "povdloadervirld.gui.normal_worlds": "Normal Worlds",
+    "povdloadervirld.gui.no_downloaded_worlds": "No Downloaded Worlds",
+
+    "povdloadervirld.config.title": "Povdloader VIrld Settings",
+    "povdloadervirld.config.category.general": "General",
+    "povdloadervirld.config.category.export": "Export",
+    "povdloadervirld.config.on": "ON",
+    "povdloadervirld.config.off": "OFF",
+    "povdloadervirld.config.done": "Done",
+    "povdloadervirld.config.reset": "Reset to Defaults",
+    "povdloadervirld.config.autoExportServer": "Auto-Export Server",
+    "povdloadervirld.config.autoExportSingleplayer": "Auto-Export Singleplayer",
+    "povdloadervirld.config.autoStartServer": "Auto-Start Server",
+    "povdloadervirld.config.autoStartSingleplayer": "Auto-Start Singleplayer",
+    "povdloadervirld.config.exportWithTexturePack": "Export with Texture Pack",
+    "povdloadervirld.config.saveContainers": "Save Containers",
+    "povdloadervirld.config.desc.autoExportServer": "Automatically export the world when leaving the server",
+    "povdloadervirld.config.desc.autoExportSingleplayer": "Automatically export singleplayer worlds when leaving the world (OFF = discard everything)",
+    "povdloadervirld.config.desc.autoStartServer": "Automatically start recording when joining a server (no need to press I)",
+    "povdloadervirld.config.desc.autoStartSingleplayer": "Automatically start recording when loading a singleplayer world (no need to press I)",
+    "povdloadervirld.config.desc.exportWithTexturePack": "Include server texture pack in export",
+    "povdloadervirld.config.desc.saveContainers": "Save container inventories (chests, barrels, etc.) when exporting"
+}

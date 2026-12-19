@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "net.plokivill.povdloadervirld.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientChunkManagerMixin",
+    "BlockInteractionMixin",
+    "ChunkDataMixin",
+    "ContainerMixin",
+    "HandledScreenMixin",
+    "SelectWorldScreenMixin",
+    "TitleScreenMixin",
+    "WorldEntryMixin",
+    "LevelStorageMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ServerResourcePackManagerMixin",
+    "WorldListWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

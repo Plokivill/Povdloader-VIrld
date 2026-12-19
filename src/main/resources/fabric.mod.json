@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "povdloadervirld",
+  "version": "${version}",
+  "name": "Povdloader VIrld",
+  "description": "Client-side world downloader mod for Minecraft 26.3 Fabric.",
+  "authors": [
+    "Plokivill"
+  ],
+  "contact": {
+    "sources": "https://github.com"
+  },
+  "license": "CC0-1.0",
+  "accessWidener": "povdloadervirld.accesswidener",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.plokivill.povdloadervirld.PovdloaderVirldClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "povdloadervirld.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "icon": "assets/povdloadervirld/icon.png"
+    }
+  }
+}

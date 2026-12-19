@@ -1,0 +1,30 @@
+{
+    "key.povdloadervirld.record": "Aufnahme starten/stoppen",
+    "key.povdloadervirld.export": "Welt exportieren",
+    "key.povdloadervirld.clear": "Cache leeren",
+    "key.category.povdloadervirld.category": "Povdloader VIrld",
+
+    "povdloadervirld.gui.downloaded_worlds": "Heruntergeladene Welten",
+    "povdloadervirld.gui.normal_worlds": "Normale Welten",
+    "povdloadervirld.gui.no_downloaded_worlds": "Keine heruntergeladenen Welten vorhanden",
+
+    "povdloadervirld.config.title": "Povdloader VIrld Einstellungen",
+    "povdloadervirld.config.category.general": "Allgemein",
+    "povdloadervirld.config.category.export": "Export",
+    "povdloadervirld.config.on": "AN",
+    "povdloadervirld.config.off": "AUS",
+    "povdloadervirld.config.done": "Fertig",
+    "povdloadervirld.config.reset": "Zurücksetzen",
+    "povdloadervirld.config.autoExportServer": "Auto-Export Server",
+    "povdloadervirld.config.autoExportSingleplayer": "Auto-Export Singleplayer",
+    "povdloadervirld.config.autoStartServer": "Auto-Start Server",
+    "povdloadervirld.config.autoStartSingleplayer": "Auto-Start Singleplayer",
+    "povdloadervirld.config.exportWithTexturePack": "Mit Texturpaket exportieren",
+    "povdloadervirld.config.saveContainers": "Container speichern",
+    "povdloadervirld.config.desc.autoExportServer": "Welt automatisch exportieren, wenn der Server verlassen wird",
+    "povdloadervirld.config.desc.autoExportSingleplayer": "Singleplayer-Welten automatisch exportieren beim Verlassen der Welt (AUS = nichts speichern)",
+    "povdloadervirld.config.desc.autoStartServer": "Automatisch mit der Aufnahme beginnen, wenn ein Server betreten wird (kein I drücken nötig)",
+    "povdloadervirld.config.desc.autoStartSingleplayer": "Automatisch mit der Aufnahme beginnen, wenn eine Singleplayer-Welt geladen wird (kein I drücken nötig)",
+    "povdloadervirld.config.desc.exportWithTexturePack": "Server-Texturpaket im Export einschließen",
+    "povdloadervirld.config.desc.saveContainers": "Inventare von Containern (Truhen, Fässer, etc.) beim Export speichern"
+}

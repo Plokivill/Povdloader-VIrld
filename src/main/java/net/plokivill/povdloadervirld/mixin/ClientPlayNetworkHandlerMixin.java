@@ -1,0 +1,15 @@
+package net.plokivill.povdloadervirld.mixin;
+import net.fabricmc.api.*;
+import net.minecraft.client.multiplayer.ClientPacketListener;
+import net.minecraft.network.protocol.game.ClientboundLoginPacket;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.*;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+@Environment(EnvType.CLIENT)
+@Mixin(ClientPacketListener.class)
+public abstract class ClientPlayNetworkHandlerMixin {
+   @Inject(method = "handleLogin", at = @At("TAIL"))
+   private void onGameJoin(ClientboundLoginPacket packet, CallbackInfo ci) {
+      System.out.println("[Povdloader VIrld] Game joined");
+   }
+}
